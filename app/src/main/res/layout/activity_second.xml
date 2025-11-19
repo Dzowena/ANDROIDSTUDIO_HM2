@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="#F9F9F9"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header"
+        android:layout_width="327dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="68dp"
+        android:gravity="center"
+        android:layout_marginHorizontal="24dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+
+        <ImageView
+            android:id="@+id/backButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/back"
+            app:layout_constraintStart_toStartOf="@id/header"
+            app:layout_constraintTop_toTopOf="@id/header"
+            />
+
+        <TextView
+            android:id="@+id/detailsText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Order"
+            android:textSize="16sp"
+            android:fontFamily="@font/sora_semibold"
+            app:layout_constraintStart_toStartOf="@id/header"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/header"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="327dp"
+        android:layout_marginTop="30dp"
+        android:layout_height="43dp"
+        android:padding="5dp"
+        android:background="@drawable/button_rounded_corners"
+        app:layout_constraintStart_toStartOf="@id/header"
+        app:layout_constraintTop_toBottomOf="@id/header"
+        android:id="@+id/twoButtons">
+
+
+        <Button
+            android:id="@+id/deliverButton"
+            android:layout_width="153dp"
+            android:layout_height="wrap_content"
+            android:paddingTop="0dp"
+            android:paddingBottom="0dp"
+            android:background="@drawable/button_rounded_corners2"
+            app:backgroundTint="@null"
+            android:text="Deliver"
+            app:layout_constraintStart_toStartOf="@id/twoButtons"
+            app:layout_constraintTop_toTopOf="@id/twoButtons"
+            android:fontFamily="@font/sora_semibold"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"/>
+
+        <Button
+            android:id="@+id/pickUpButton"
+            android:layout_width="153dp"
+            android:paddingTop="0dp"
+            android:paddingBottom="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/button_rounded_corners"
+            app:backgroundTint="@null"
+            android:text="Pick up"
+            app:layout_constraintEnd_toEndOf="@id/twoButtons"
+            app:layout_constraintTop_toTopOf="@id/twoButtons"
+            android:fontFamily="@font/sora_regular"
+            android:textColor="#242424"
+            android:textSize="15sp"/>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/deliveryAddressTExt"
+        app:layout_constraintStart_toStartOf="@id/twoButtons"
+        app:layout_constraintTop_toBottomOf="@id/twoButtons"
+        android:text="Delivery Address"
+        android:layout_marginTop="20dp"
+        android:textSize="16sp"
+        android:fontFamily="@font/sora_semibold"
+        android:textColor="#242424"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/addressesText"
+        app:layout_constraintStart_toStartOf="@id/twoButtons"
+        app:layout_constraintTop_toBottomOf="@id/deliveryAddressTExt"
+        android:layout_marginTop="10dp">
+
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/firstAddress"
+            app:layout_constraintStart_toStartOf="@id/addressesText"
+            app:layout_constraintTop_toTopOf="@id/addressesText"
+            android:text="Jl. Kpg Sutoyo"
+            android:textColor="#313131"
+            android:textSize="14sp"
+            android:fontFamily="@font/sora_semibold"/>
+        
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/secondAddress"
+            android:text="Kpg. Sutoyo No. 620, Bilzen, Tanjungbalai."
+            app:layout_constraintStart_toStartOf="@id/addressesText"
+            app:layout_constraintTop_toBottomOf="@id/firstAddress"
+            android:textSize="12sp"
+            android:fontFamily="@font/sora_regular"
+            android:textColor="#A2A2A2"
+            android:layout_marginTop="2dp"/>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/editButtons"
+        app:layout_constraintStart_toStartOf="@id/twoButtons"
+        app:layout_constraintTop_toBottomOf="@id/addressesText"
+        android:layout_marginTop="20dp">
+
+
+        <ImageButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/editAddress"
+            android:background="#F9F9F9"
+            android:src="@drawable/edit_address"
+            app:layout_constraintStart_toStartOf="@id/editButtons"
+            app:layout_constraintTop_toTopOf="@id/editButtons"
+            />
+
+        <ImageButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/addNote"
+            android:background="#F9F9F9"
+            android:layout_marginLeft="5dp"
+            android:src="@drawable/add_note"
+            app:layout_constraintStart_toEndOf="@id/editAddress"
+            app:layout_constraintTop_toTopOf="@id/editButtons"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@+id/line2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/editButtons"
+        android:src="@drawable/line2"
+        android:layout_marginTop="15dp"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/caffeMoccaChoice"
+        android:layout_marginTop="15dp"
+        app:layout_constraintStart_toStartOf="@id/twoButtons"
+        app:layout_constraintTop_toBottomOf="@id/line2">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/smallerCoffe"
+            app:layout_constraintStart_toStartOf="@id/caffeMoccaChoice"
+            app:layout_constraintTop_toTopOf="@id/caffeMoccaChoice"
+            android:src="@drawable/smaller_coffe"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_marginTop="3dp"
+            android:orientation="vertical"
+            android:id="@+id/caffeFoam"
+            app:layout_constraintStart_toEndOf="@id/smallerCoffe"
+            app:layout_constraintTop_toTopOf="@id/caffeMoccaChoice">
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Caffe Mocha"
+                android:textSize="16sp"
+                android:fontFamily="@font/sora_semibold"
+                android:textColor="#242424"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Deep Foam"
+                android:textSize="12sp"
+                android:textColor="#A2A2A2"
+                android:fontFamily="@font/sora_regular"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:id="@+id/minusPlus"
+            android:layout_marginLeft="50dp"
+            android:layout_marginTop="15dp"
+            app:layout_constraintStart_toEndOf="@id/caffeFoam"
+            app:layout_constraintTop_toTopOf="@id/caffeMoccaChoice">
+
+
+            <ImageButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/minusButton"
+                android:src="@drawable/minus"
+                android:layout_marginLeft="15dp"
+                android:background="#F9F9F9"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1"
+                android:textSize="14sp"
+                android:layout_marginLeft="20dp"
+                android:fontFamily="@font/sora_semibold"
+                android:textColor="#2A2A2A"/>
+
+
+            <ImageButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/plusButton"
+                android:src="@drawable/plus"
+                android:layout_marginLeft="20dp"
+                android:background="#F9F9F9"/>
+
+
+        </LinearLayout>
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/line3"
+        android:id="@+id/line3"
+        android:layout_marginTop="15dp"
+        app:layout_constraintStarttoStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/caffeMoccaChoice"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="327dp"
+        android:layout_height="56dp"
+        android:id="@+id/discountApplies"
+        android:background="@drawable/button_rounded_corners3"
+        app:layout_constraintStart_toStartOf="@id/twoButtons"
+        app:layout_constraintTop_toBottomOf="@id/line3"
+        android:layout_marginTop="15dp">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/discountImage"
+        android:src="@drawable/discount"
+        android:background="#FFFFFF"
+        android:layout_marginLeft="10dp"
+        app:layout_constraintStart_toStartOf="@id/discountApplies"
+        app:layout_constraintTop_toTopOf="@id/discountApplies"
+        app:layout_constraintBottom_toBottomOf="@id/discountApplies"/>
+
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1 Discount is Applies"
+            android:id="@+id/aplliesText"
+            android:textSize="14sp"
+            android:fontFamily="@font/sora_semibold"
+            app:layout_constraintBottom_toBottomOf="@id/discountApplies"
+            app:layout_constraintStart_toEndOf="@id/discountImage"
+            app:layout_constraintTop_toTopOf="@id/discountApplies"
+            android:layout_marginLeft="18dp"/>\
+
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/forward"
+            app:layout_constraintEnd_toEndOf="@id/discountApplies"
+            app:layout_constraintTop_toTopOf="@id/discountApplies"
+            app:layout_constraintBottom_toBottomOf="@id/discountApplies"
+            android:layout_marginRight="10dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/payment"
+        app:layout_constraintStart_toStartOf="@+id/discountApplies"
+        app:layout_constraintTop_toBottomOf="@+id/discountApplies"
+        android:layout_marginTop="20dp"
+        android:text="Payment Summary"
+        android:textSize="16sp"
+        android:fontFamily="@font/sora_semibold"
+        android:textColor="#242424"/>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="327dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/bigTexts"
+        app:layout_constraintStart_toStartOf="@id/header"
+        app:layout_constraintTop_toBottomOf="@+id/payment"
+        android:layout_marginTop="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="@id/bigTexts"
+            app:layout_constraintTop_toTopOf="@id/bigTexts"
+            android:text="Price"
+            android:textSize="14sp"
+            android:textColor="#313131"
+            android:fontFamily="@font/sora_regular"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="@id/bigTexts"
+            app:layout_constraintTop_toTopOf="@id/bigTexts"
+            android:text="$ 4.53"
+            android:textColor="#242424"
+            android:textSize="14sp"
+            android:fontFamily="@font/sora_semibold"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="327dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/bigText2"
+        app:layout_constraintStart_toStartOf="@id/header"
+        app:layout_constraintTop_toBottomOf="@id/bigTexts"
+        android:layout_marginTop="10dp">
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="@id/bigText2"
+            app:layout_constraintTop_toTopOf="@id/bigText2"
+            android:text="Delivery Fee"
+            android:textSize="14sp"
+            android:fontFamily="@font/sora_regular"
+            android:textColor="#313131"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toStartOf="@id/lastText"
+            app:layout_constraintTop_toTopOf="@id/bigText2"
+            android:text="@string/strikethrough_text1"
+            android:fontFamily="@font/sora_regular"
+            android:textSize="14sp"
+            android:layout_marginRight="5dp"
+            android:textColor="#2A2A2A"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/lastText"
+            app:layout_constraintEnd_toEndOf="@id/bigText2"
+            app:layout_constraintTop_toTopOf="@id/bigText2"
+            android:text="$ 1.0"
+            android:fontFamily="@font/sora_semibold"
+            android:textSize="14sp"
+            android:textColor="#242424"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:id="@+id/bottom2"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/round_background"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bigText2">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/walletLine"
+            android:layout_width="327dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/bottom2">
+
+
+            <ImageView
+                android:id="@+id/walletPicture"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/wallet"
+                app:layout_constraintBottom_toBottomOf="@id/walletLine"
+                app:layout_constraintStart_toStartOf="@id/walletLine"
+                app:layout_constraintTop_toTopOf="@id/walletLine" />
+
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:orientation="vertical"
+                app:layout_constraintBottom_toBottomOf="@id/walletLine"
+                app:layout_constraintStart_toEndOf="@id/walletPicture"
+                app:layout_constraintTop_toTopOf="@id/walletLine">
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/sora_semibold"
+                    android:text="Cash/Wallet"
+                    android:textColor="#242424"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/sora_semibold"
+                    android:text="$ 5.53"
+                    android:textColor="#C67C4E"
+                    android:textSize="12sp" />
+
+
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/down_arrow"
+                app:layout_constraintBottom_toBottomOf="@id/walletLine"
+                app:layout_constraintEnd_toEndOf="@+id/walletLine"
+                app:layout_constraintTop_toTopOf="@id/walletLine" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/order_button"
+            app:layout_constraintTop_toBottomOf="@id/walletLine"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="15dp"/>
+
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/homeIndicator"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:src="@drawable/home_indicator"
+            android:layout_marginBottom="10dp"/>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

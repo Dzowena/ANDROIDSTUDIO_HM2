@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="#F9F9F9"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="match_parent">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header"
+        android:layout_width="327dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="68dp"
+        android:gravity="center"
+        android:layout_marginHorizontal="24dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+
+        <ImageView
+            android:id="@+id/backButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/back"
+            app:layout_constraintStart_toStartOf="@id/header"
+            app:layout_constraintTop_toTopOf="@id/header"
+            />
+
+        <TextView
+            android:id="@+id/detailsText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Detail"
+            android:textSize="16sp"
+            android:fontFamily="@font/sora_semibold"
+            app:layout_constraintStart_toStartOf="@id/header"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/header"/>
+
+
+
+        <ImageView
+            android:id="@+id/hearthButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/heart"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/header"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/smallCoffe"
+        android:layout_marginTop="37dp"
+        android:src="@drawable/small_coffe"
+        app:layout_constraintTop_toBottomOf="@id/header"
+        app:layout_constraintStart_toStartOf="@id/header"
+        app:layout_constraintEnd_toEndOf="@id/header"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/mochaText"
+        android:text="Caffe Mocha"
+        android:textSize="20sp"
+        android:fontFamily="@font/sora_semibold"
+        app:layout_constraintStart_toStartOf="@id/header"
+        app:layout_constraintTop_toBottomOf="@id/smallCoffe"
+        android:layout_marginTop="15dp"
+        android:textColor="@color/black"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="327dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/middleButtons"
+        app:layout_constraintTop_toBottomOf="@id/mochaText"
+        app:layout_constraintStart_toStartOf="@id/header"
+        app:layout_constraintEnd_toEndOf="@id/header"
+        android:foregroundGravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/iceHot"
+            android:text="Ice/Hot"
+            android:textSize="12sp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/sora_regular"
+            android:textColor="#A2A2A2"
+            app:layout_constraintStart_toStartOf="@id/middleButtons"
+            app:layout_constraintTop_toTopOf="@id/middleButtons"/>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/scooter"
+            android:src="@drawable/scooter"
+            android:layout_marginLeft="130dp"
+            app:layout_constraintStart_toEndOf="@id/iceHot"
+            app:layout_constraintTop_toTopOf="@id/middleButtons"/>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/bean"
+            android:src="@drawable/bean"
+            android:layout_marginLeft="10dp"
+            app:layout_constraintStart_toEndOf="@id/scooter"
+            app:layout_constraintTop_toTopOf="@id/middleButtons"/>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/milk"
+            android:src="@drawable/milk"
+            android:layout_marginLeft="10dp"
+            app:layout_constraintStart_toEndOf="@id/bean"
+            app:layout_constraintTop_toTopOf="@id/middleButtons"/>
+
+
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/ratingText"
+        android:gravity="center"
+        app:layout_constraintStart_toStartOf="@id/header"
+        app:layout_constraintTop_toBottomOf="@id/middleButtons">
+
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/star"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" 4.8"
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/sora_semibold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" (230)"
+            android:textColor="#A8A5A5"
+            android:textSize="12sp"
+            android:fontFamily="@font/sora_regular"/>
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/line"
+        android:id="@+id/line"
+        android:layout_marginLeft="20dp"
+        app:layout_constraintStart_toStartOf="@id/ratingText"
+        app:layout_constraintTop_toBottomOf="@id/ratingText"
+        android:layout_marginTop="15dp"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="327dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/descriptionText"
+        android:layout_marginTop="15dp"
+        app:layout_constraintStart_toStartOf="@id/header"
+        app:layout_constraintTop_toBottomOf="@id/line"
+        >
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/description"
+            android:text="Description"
+            android:textSize="16sp"
+            android:fontFamily="@font/sora_semibold"
+            android:textColor="@color/black"
+            app:layout_constraintStart_toStartOf="@id/descriptionText"
+            app:layout_constraintTop_toTopOf="@id/descriptionText"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="13.5sp"
+            android:id="@+id/bigText"
+            android:maxLines="3"
+            android:fontFamily="@font/sora_light"
+            android:textColor="#A2A2A2"
+            android:text="A cappuccino is an approximately 150 ml (5 oz) beverage, with 25 ml of espresso coffee and 85ml of fresh milk the fo.. "
+            app:layout_constraintTop_toBottomOf="@+id/description"
+            app:layout_constraintStart_toStartOf="@id/description"/>
+
+
+
+
+
+
+
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/sizeText"
+        android:text="Size"
+        android:fontFamily="@font/sora_semibold"
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="@id/header"
+        app:layout_constraintTop_toBottomOf="@id/descriptionText"
+        android:layout_marginTop="25dp"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="327dp"
+        android:layout_height="wrap_content"
+        android:id="@+id/sizes"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/sizeText"
+        app:layout_constraintStart_toStartOf="@id/header">
+
+        <ImageView
+            android:id="@+id/smallSize"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/small_size"
+            app:layout_constraintStart_toStartOf="@id/sizes"
+            app:layout_constraintTop_toTopOf="@id/sizes"/>
+        
+        <ImageView
+            android:id="@+id/mediumSize"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/medium_size"
+            app:layout_constraintStart_toStartOf="@id/sizes"
+            app:layout_constraintEnd_toEndOf="@id/sizes"
+            app:layout_constraintTop_toTopOf="@id/sizes"/>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/largeSize"
+            android:src="@drawable/large_size"
+            app:layout_constraintEnd_toEndOf="@id/sizes"
+            app:layout_constraintTop_toTopOf="@id/sizes"/>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:id="@+id/bottom"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/round_background"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/sizes"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="327dp"
+            android:layout_height="wrap_content"
+            android:id="@+id/priceAndBuy"
+            app:layout_constraintStart_toStartOf="@id/bottom"
+            android:layout_marginHorizontal="34dp"
+            app:layout_constraintTop_toTopOf="@id/bottom"
+            android:layout_marginTop="20dp">
+
+          <LinearLayout
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:id="@+id/price"
+              app:layout_constraintStart_toStartOf="@id/priceAndBuy"
+              app:layout_constraintTop_toTopOf="@id/priceAndBuy"
+              android:orientation="vertical">
+
+
+              <TextView
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:textColor="#909090"
+                  android:text="Price"
+                  android:fontFamily="@font/sora_regular"
+                  android:textSize="14sp"/>
+
+              <TextView
+                  android:layout_width="wrap_content"
+                  android:layout_height="wrap_content"
+                  android:text="$ 4.53"
+                  android:textSize="18sp"
+                  android:textColor="#C67C4E"
+                  android:fontFamily="@font/sora_semibold"/>
+          </LinearLayout>
+
+
+           <ImageView
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:id="@+id/bigButton"
+               android:src="@drawable/big_button"
+               app:layout_constraintEnd_toEndOf="@id/priceAndBuy"
+               app:layout_constraintTop_toTopOf="@id/priceAndBuy"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/homeIndicator"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:src="@drawable/home_indicator"
+            android:layout_marginBottom="10dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
