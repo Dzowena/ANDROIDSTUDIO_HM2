@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="#050505"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/bigCoffee"
+        android:src="@drawable/big_coffee"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="327dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        android:id="@+id/finalConteiner"
+        android:layout_marginTop="500dp"
+        android:layout_marginHorizontal="24dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/Delight"
+            android:text="Fall in Love with Coffee in Blissful Delight!"
+            android:textSize="32sp"
+            android:maxLines="3"
+            android:gravity="center"
+            android:fontFamily="@font/sora_semibold"
+            android:textColor="#FFFFFF"
+            android:lineSpacingExtra="8dp"
+            app:layout_constraintStart_toStartOf="@id/finalConteiner"
+            app:layout_constraintEnd_toEndOf="@id/finalConteiner"
+            app:layout_constraintTop_toTopOf="@id/finalConteiner"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/smallText"
+            android:textColor="#A2A2A2"
+            android:text="Welcome to our cozy coffee corner, where every cup is a delightful for you."
+            android:fontFamily="@font/sora_regular"
+            android:layout_marginTop="10dp"
+            app:layout_constraintTop_toBottomOf="@id/Delight"
+            app:layout_constraintStart_toStartOf="@id/Delight"
+            android:gravity="center"
+            android:textSize="14sp"/>
+
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="@id/finalConteiner"
+            app:layout_constraintEnd_toEndOf="@+id/finalConteiner"
+            app:layout_constraintTop_toBottomOf="@id/smallText"
+            android:layout_marginTop="30dp"
+            android:src="@drawable/get_started_button"/>
+
+
+
+
+
+
+
+
+
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/homeIndicator"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:src="@drawable/home_indicator"
+        android:layout_marginBottom="10dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
